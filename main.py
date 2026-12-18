@@ -42,7 +42,7 @@ def solve_bytes(data: bytes) -> bytes:
                     dist[v] = nd
                     push(pq, nd << 13 | v)
         out.append(str(count) + " " + str(total))
-    return "\n".join(out).encode()
+    return ("\n".join(out) + "\n").encode()
 
 def main() -> None:
     in_dir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
